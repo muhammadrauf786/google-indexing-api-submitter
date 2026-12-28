@@ -4,3 +4,5 @@ __pycache__/
 .env
 *.log
 *.zip
+*service-account*.json
+*credentials*.json
